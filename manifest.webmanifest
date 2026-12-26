@@ -1,0 +1,17 @@
+{
+  "name": "MEDIA CLEANER \u2014 Photo Studio",
+  "short_name": "Photo Cleaner",
+  "description": "Private photo-only studio that removes corner star marks and strips AI content metadata (C2PA, JUMBF, XMP, IPTC, EXIF, GPS) locally in your browser.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#05070b",
+  "theme_color": "#05070b",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
